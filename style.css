@@ -1,4 +1,7 @@
+*{
+    background-color: lightblue;
+}
 h1{
-    color: darkblue;
-    background-color: lightgrey;
+    color: white;
+    background-color: blue;
 }
